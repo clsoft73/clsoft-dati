@@ -1,31 +1,31 @@
 {
-  "aggiornato": "2026-12-14 13:30",
+  "aggiornato": "2026-12-14 16:42",
   "app": [
     {
       "nome": "3D-Body",
       "pacchetto": "net.iappscl.body3d",
-      "download": 422,
-      "attivi": 197,
-      "disinstallazioni": 225,
-      "download_prec": 412,
-      "attivi_prec": 192,
-      "disinstallazioni_prec": 220,
-      "download30": 405,
+      "download": 433,
+      "attivi": 199,
+      "disinstallazioni": 234,
+      "download_prec": 422,
+      "attivi_prec": 197,
+      "disinstallazioni_prec": 225,
+      "download30": 416,
       "dal": "2026-10-25",
-      "dati_al": "2026-12-09"
+      "dati_al": "2026-12-10"
     },
     {
       "nome": "AppLock",
       "pacchetto": "net.iappscl.applock",
-      "download": 505,
+      "download": 510,
       "attivi": 93,
-      "disinstallazioni": 412,
-      "download_prec": 501,
-      "attivi_prec": 94,
-      "disinstallazioni_prec": 407,
-      "download30": 488,
+      "disinstallazioni": 417,
+      "download_prec": 505,
+      "attivi_prec": 93,
+      "disinstallazioni_prec": 412,
+      "download30": 492,
       "dal": "2026-10-25",
-      "dati_al": "2026-12-09"
+      "dati_al": "2026-12-10"
     },
     {
       "nome": "Ausculto",
@@ -34,11 +34,11 @@
       "attivi": 8,
       "disinstallazioni": 19,
       "download_prec": 27,
-      "attivi_prec": 7,
-      "disinstallazioni_prec": 20,
+      "attivi_prec": 8,
+      "disinstallazioni_prec": 19,
       "download30": 10,
       "dal": "2026-11-03",
-      "dati_al": "2026-12-09"
+      "dati_al": "2026-12-10"
     },
     {
       "nome": "Avvisami",
@@ -47,11 +47,11 @@
       "attivi": 6,
       "disinstallazioni": 14,
       "download_prec": 20,
-      "attivi_prec": 5,
-      "disinstallazioni_prec": 15,
+      "attivi_prec": 6,
+      "disinstallazioni_prec": 14,
       "download30": 2,
       "dal": "2026-09-26",
-      "dati_al": "2026-12-09"
+      "dati_al": "2026-12-10"
     },
     {
       "nome": "Blokko",
@@ -64,7 +64,7 @@
       "disinstallazioni_prec": 16,
       "download30": 0,
       "dal": "2026-10-09",
-      "dati_al": "2026-12-09"
+      "dati_al": "2026-12-10"
     },
     {
       "nome": "Bubbles",
@@ -73,50 +73,50 @@
       "attivi": 7,
       "disinstallazioni": 20,
       "download_prec": 27,
-      "attivi_prec": 6,
-      "disinstallazioni_prec": 21,
-      "download30": 5,
+      "attivi_prec": 7,
+      "disinstallazioni_prec": 20,
+      "download30": 4,
       "dal": "2026-09-26",
-      "dati_al": "2026-12-09"
+      "dati_al": "2026-12-10"
     },
     {
       "nome": "Don't Call!",
       "pacchetto": "net.iappscl.dontcall",
       "download": 52,
-      "attivi": 9,
-      "disinstallazioni": 43,
+      "attivi": 7,
+      "disinstallazioni": 45,
       "download_prec": 52,
-      "attivi_prec": 8,
-      "disinstallazioni_prec": 44,
+      "attivi_prec": 9,
+      "disinstallazioni_prec": 43,
       "download30": 7,
       "dal": "2026-09-17",
-      "dati_al": "2026-12-09"
+      "dati_al": "2026-12-10"
     },
     {
       "nome": "Flipper",
       "pacchetto": "net.iappscl.flipper",
       "download": 46,
-      "attivi": 17,
-      "disinstallazioni": 29,
-      "download_prec": 45,
+      "attivi": 13,
+      "disinstallazioni": 33,
+      "download_prec": 46,
       "attivi_prec": 17,
-      "disinstallazioni_prec": 28,
-      "download30": 42,
+      "disinstallazioni_prec": 29,
+      "download30": 33,
       "dal": "2026-11-09",
-      "dati_al": "2026-12-09"
+      "dati_al": "2026-12-10"
     },
     {
       "nome": "Future Bricks",
       "pacchetto": "net.iappscl.bricks",
-      "download": 14,
+      "download": 15,
       "attivi": 6,
-      "disinstallazioni": 8,
+      "disinstallazioni": 9,
       "download_prec": 14,
-      "attivi_prec": 5,
-      "disinstallazioni_prec": 9,
-      "download30": 11,
+      "attivi_prec": 6,
+      "disinstallazioni_prec": 8,
+      "download30": 4,
       "dal": "2026-11-09",
-      "dati_al": "2026-12-09"
+      "dati_al": "2026-12-10"
     },
     {
       "nome": "Gravix",
@@ -125,24 +125,24 @@
       "attivi": 7,
       "disinstallazioni": 14,
       "download_prec": 21,
-      "attivi_prec": 6,
-      "disinstallazioni_prec": 15,
+      "attivi_prec": 7,
+      "disinstallazioni_prec": 14,
       "download30": 3,
       "dal": "2026-10-25",
-      "dati_al": "2026-12-09"
+      "dati_al": "2026-12-10"
     },
     {
       "nome": "Legami",
       "pacchetto": "net.iappscl.legami",
       "download": 28,
-      "attivi": 12,
-      "disinstallazioni": 16,
+      "attivi": 11,
+      "disinstallazioni": 17,
       "download_prec": 28,
       "attivi_prec": 12,
       "disinstallazioni_prec": 16,
       "download30": 11,
       "dal": "2026-10-25",
-      "dati_al": "2026-12-09"
+      "dati_al": "2026-12-10"
     },
     {
       "nome": "Lumen",
@@ -151,63 +151,63 @@
       "attivi": 8,
       "disinstallazioni": 15,
       "download_prec": 23,
-      "attivi_prec": 7,
-      "disinstallazioni_prec": 16,
+      "attivi_prec": 8,
+      "disinstallazioni_prec": 15,
       "download30": 5,
       "dal": "2026-10-25",
-      "dati_al": "2026-12-09"
+      "dati_al": "2026-12-10"
     },
     {
       "nome": "Nìmbora",
       "pacchetto": "net.iappscl.nimbora",
       "download": 20,
-      "attivi": 7,
-      "disinstallazioni": 13,
+      "attivi": 6,
+      "disinstallazioni": 14,
       "download_prec": 20,
       "attivi_prec": 7,
       "disinstallazioni_prec": 13,
       "download30": 4,
       "dal": "2026-11-03",
-      "dati_al": "2026-12-09"
+      "dati_al": "2026-12-10"
     },
     {
       "nome": "Numaze",
       "pacchetto": "net.iappscl.numaze",
       "download": 14,
-      "attivi": 8,
-      "disinstallazioni": 6,
+      "attivi": 7,
+      "disinstallazioni": 7,
       "download_prec": 14,
-      "attivi_prec": 6,
-      "disinstallazioni_prec": 8,
-      "download30": 12,
+      "attivi_prec": 8,
+      "disinstallazioni_prec": 6,
+      "download30": 4,
       "dal": "2026-11-09",
-      "dati_al": "2026-12-09"
+      "dati_al": "2026-12-10"
     },
     {
       "nome": "OneTool",
       "pacchetto": "net.iappscl.onetool",
       "download": 25,
-      "attivi": 8,
-      "disinstallazioni": 17,
-      "download_prec": 24,
-      "attivi_prec": 5,
-      "disinstallazioni_prec": 19,
+      "attivi": 6,
+      "disinstallazioni": 19,
+      "download_prec": 25,
+      "attivi_prec": 8,
+      "disinstallazioni_prec": 17,
       "download30": 6,
       "dal": "2026-09-21",
-      "dati_al": "2026-12-09"
+      "dati_al": "2026-12-10"
     },
     {
       "nome": "Rec&Play",
       "pacchetto": "net.iappscl.recplay",
-      "download": 314,
-      "attivi": 153,
-      "disinstallazioni": 161,
-      "download_prec": 286,
-      "attivi_prec": 141,
-      "disinstallazioni_prec": 145,
-      "download30": 278,
+      "download": 343,
+      "attivi": 167,
+      "disinstallazioni": 176,
+      "download_prec": 314,
+      "attivi_prec": 153,
+      "disinstallazioni_prec": 161,
+      "download30": 305,
       "dal": "2026-10-09",
-      "dati_al": "2026-12-09"
+      "dati_al": "2026-12-10"
     },
     {
       "nome": "Relaxx",
@@ -218,35 +218,35 @@
       "download_prec": 21,
       "attivi_prec": 7,
       "disinstallazioni_prec": 14,
-      "download30": 17,
+      "download30": 8,
       "dal": "2026-11-09",
-      "dati_al": "2026-12-09"
+      "dati_al": "2026-12-10"
     },
     {
       "nome": "Trip Friend",
       "pacchetto": "net.iappscl.tripfriend",
       "download": 26,
-      "attivi": 13,
-      "disinstallazioni": 13,
+      "attivi": 11,
+      "disinstallazioni": 15,
       "download_prec": 26,
       "attivi_prec": 13,
       "disinstallazioni_prec": 13,
-      "download30": 23,
+      "download30": 14,
       "dal": "2026-11-09",
-      "dati_al": "2026-12-09"
+      "dati_al": "2026-12-10"
     },
     {
       "nome": "TrovAuto",
       "pacchetto": "net.iappscl.trovauto",
-      "download": 31,
+      "download": 32,
       "attivi": 6,
-      "disinstallazioni": 25,
+      "disinstallazioni": 26,
       "download_prec": 31,
-      "attivi_prec": 5,
-      "disinstallazioni_prec": 26,
-      "download30": 4,
+      "attivi_prec": 6,
+      "disinstallazioni_prec": 25,
+      "download30": 5,
       "dal": "2026-09-20",
-      "dati_al": "2026-12-09"
+      "dati_al": "2026-12-10"
     },
     {
       "nome": "Vitrea",
@@ -257,22 +257,22 @@
       "download_prec": 16,
       "attivi_prec": 7,
       "disinstallazioni_prec": 9,
-      "download30": 14,
+      "download30": 4,
       "dal": "2026-11-09",
-      "dati_al": "2026-12-09"
+      "dati_al": "2026-12-10"
     },
     {
       "nome": "xMeteo",
       "pacchetto": "net.iappscl.xmeteo",
       "download": 138,
-      "attivi": 11,
-      "disinstallazioni": 127,
+      "attivi": 10,
+      "disinstallazioni": 128,
       "download_prec": 138,
-      "attivi_prec": 12,
-      "disinstallazioni_prec": 126,
+      "attivi_prec": 11,
+      "disinstallazioni_prec": 127,
       "download30": 24,
       "dal": "2026-09-21",
-      "dati_al": "2026-12-09"
+      "dati_al": "2026-12-10"
     }
   ]
 }
