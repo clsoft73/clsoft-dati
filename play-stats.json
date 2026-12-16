@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-16 09:49",
+  "aggiornato": "2026-12-16 10:22",
   "app": [
     {
       "nome": "3D-Body",
@@ -283,6 +283,19 @@
       "download_prec": 19,
       "attivi_prec": 17,
       "disinstallazioni_prec": 2,
+      "download30": 19,
+      "dal": "2026-11-26",
+      "dati_al": "2026-12-11"
+    },
+    {
+      "nome": "SlotRace",
+      "pacchetto": "net.iappscl.slotrace",
+      "download": 19,
+      "attivi": 16,
+      "disinstallazioni": 3,
+      "download_prec": 19,
+      "attivi_prec": 16,
+      "disinstallazioni_prec": 3,
       "download30": 19,
       "dal": "2026-11-26",
       "dati_al": "2026-12-11"
