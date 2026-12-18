@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-18 14:04",
+  "aggiornato": "2026-12-18 14:14",
   "app": [
     {
       "nome": "3D-Body",
@@ -161,14 +161,14 @@
       "nome": "Legami",
       "pacchetto": "net.iappscl.legami",
       "download": 30,
-      "attivi": 12,
-      "disinstallazioni": 18,
-      "download_prec": 29,
-      "attivi_prec": 9,
-      "disinstallazioni_prec": 20,
+      "attivi": 10,
+      "disinstallazioni": 20,
+      "download_prec": 30,
+      "attivi_prec": 12,
+      "disinstallazioni_prec": 18,
       "download30": 13,
       "dal": "2026-10-25",
-      "dati_al": "2026-12-13"
+      "dati_al": "2026-12-14"
     },
     {
       "nome": "Lumen",
@@ -306,12 +306,12 @@
       "download": 29,
       "attivi": 9,
       "disinstallazioni": 20,
-      "download_prec": 27,
-      "attivi_prec": 8,
-      "disinstallazioni_prec": 19,
-      "download30": 16,
+      "download_prec": 29,
+      "attivi_prec": 9,
+      "disinstallazioni_prec": 20,
+      "download30": 15,
       "dal": "2026-11-09",
-      "dati_al": "2026-12-13"
+      "dati_al": "2026-12-14"
     },
     {
       "nome": "TrovAuto",
@@ -332,12 +332,12 @@
       "download": 17,
       "attivi": 7,
       "disinstallazioni": 10,
-      "download_prec": 16,
-      "attivi_prec": 6,
+      "download_prec": 17,
+      "attivi_prec": 7,
       "disinstallazioni_prec": 10,
       "download30": 2,
       "dal": "2026-11-09",
-      "dati_al": "2026-12-13"
+      "dati_al": "2026-12-14"
     },
     {
       "nome": "xMeteo",
