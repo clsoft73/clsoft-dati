@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-30 18:24",
+  "aggiornato": "2026-12-30 18:57",
   "app": [
     {
       "nome": "3D-Body",
@@ -103,6 +103,19 @@
       "disinstallazioni_prec": 48,
       "download30": 4,
       "dal": "2026-09-17",
+      "dati_al": "2026-12-26"
+    },
+    {
+      "nome": "Don't Peek!",
+      "pacchetto": "net.iappscl.dontpeek",
+      "download": 14,
+      "attivi": 14,
+      "disinstallazioni": 0,
+      "download_prec": 14,
+      "attivi_prec": 16,
+      "disinstallazioni_prec": 0,
+      "download30": 14,
+      "dal": "2026-12-12",
       "dati_al": "2026-12-26"
     },
     {
@@ -220,6 +233,19 @@
       "disinstallazioni_prec": 19,
       "download30": 4,
       "dal": "2026-11-03",
+      "dati_al": "2026-12-26"
+    },
+    {
+      "nome": "NotifiBuster",
+      "pacchetto": "net.iappscl.notifibuster",
+      "download": 14,
+      "attivi": 12,
+      "disinstallazioni": 2,
+      "download_prec": 14,
+      "attivi_prec": 13,
+      "disinstallazioni_prec": 1,
+      "download30": 14,
+      "dal": "2026-12-13",
       "dati_al": "2026-12-26"
     },
     {
