@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-30 12:22",
+  "aggiornato": "2026-12-30 12:27",
   "app": [
     {
       "nome": "3D-Body",
@@ -80,6 +80,19 @@
       "dati_al": "2026-12-25"
     },
     {
+      "nome": "Darsena",
+      "pacchetto": "net.iappscl.darsena",
+      "download": 14,
+      "attivi": 12,
+      "disinstallazioni": 2,
+      "download_prec": 14,
+      "attivi_prec": 13,
+      "disinstallazioni_prec": 1,
+      "download30": 14,
+      "dal": "2026-12-13",
+      "dati_al": "2026-12-25"
+    },
+    {
       "nome": "Don't Call!",
       "pacchetto": "net.iappscl.dontcall",
       "download": 53,
@@ -90,6 +103,19 @@
       "disinstallazioni_prec": 48,
       "download30": 4,
       "dal": "2026-09-17",
+      "dati_al": "2026-12-25"
+    },
+    {
+      "nome": "Don't Touch!",
+      "pacchetto": "net.iappscl.donttouch",
+      "download": 20,
+      "attivi": 15,
+      "disinstallazioni": 5,
+      "download_prec": 20,
+      "attivi_prec": 16,
+      "disinstallazioni_prec": 4,
+      "download30": 20,
+      "dal": "2026-12-13",
       "dati_al": "2026-12-25"
     },
     {
