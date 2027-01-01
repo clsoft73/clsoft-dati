@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2027-01-01 17:03",
+  "aggiornato": "2027-01-01 19:41",
   "app": [
     {
       "nome": "3D-Body",
@@ -122,14 +122,14 @@
       "nome": "Don't Touch!",
       "pacchetto": "net.iappscl.donttouch",
       "download": 20,
-      "attivi": 14,
-      "disinstallazioni": 6,
+      "attivi": 13,
+      "disinstallazioni": 7,
       "download_prec": 20,
       "attivi_prec": 14,
       "disinstallazioni_prec": 6,
       "download30": 20,
       "dal": "2026-12-13",
-      "dati_al": "2026-12-27"
+      "dati_al": "2026-12-28"
     },
     {
       "nome": "Flipper",
@@ -226,14 +226,14 @@
       "nome": "Nìmbora",
       "pacchetto": "net.iappscl.nimbora",
       "download": 23,
-      "attivi": 6,
-      "disinstallazioni": 17,
+      "attivi": 3,
+      "disinstallazioni": 20,
       "download_prec": 23,
       "attivi_prec": 6,
       "disinstallazioni_prec": 17,
-      "download30": 4,
+      "download30": 3,
       "dal": "2026-11-03",
-      "dati_al": "2026-12-27"
+      "dati_al": "2026-12-28"
     },
     {
       "nome": "NotifiBuster",
@@ -252,14 +252,14 @@
       "nome": "Numaze",
       "pacchetto": "net.iappscl.numaze",
       "download": 15,
-      "attivi": 4,
-      "disinstallazioni": 11,
+      "attivi": 2,
+      "disinstallazioni": 13,
       "download_prec": 15,
       "attivi_prec": 4,
       "disinstallazioni_prec": 11,
-      "download30": 2,
+      "download30": 1,
       "dal": "2026-11-09",
-      "dati_al": "2026-12-27"
+      "dati_al": "2026-12-28"
     },
     {
       "nome": "Ochre",
@@ -330,14 +330,14 @@
       "nome": "Roadia",
       "pacchetto": "net.iappscl.roadia",
       "download": 23,
-      "attivi": 5,
-      "disinstallazioni": 18,
+      "attivi": 4,
+      "disinstallazioni": 19,
       "download_prec": 23,
-      "attivi_prec": 6,
-      "disinstallazioni_prec": 17,
-      "download30": 9,
+      "attivi_prec": 5,
+      "disinstallazioni_prec": 18,
+      "download30": 6,
       "dal": "2026-11-26",
-      "dati_al": "2026-12-27"
+      "dati_al": "2026-12-28"
     },
     {
       "nome": "SlotRace",
@@ -382,14 +382,14 @@
       "nome": "Vitrea",
       "pacchetto": "net.iappscl.vitrea",
       "download": 17,
-      "attivi": 5,
-      "disinstallazioni": 12,
+      "attivi": 3,
+      "disinstallazioni": 14,
       "download_prec": 17,
-      "attivi_prec": 7,
-      "disinstallazioni_prec": 10,
-      "download30": 2,
+      "attivi_prec": 5,
+      "disinstallazioni_prec": 12,
+      "download30": 1,
       "dal": "2026-11-09",
-      "dati_al": "2026-12-27"
+      "dati_al": "2026-12-28"
     },
     {
       "nome": "xMeteo",
